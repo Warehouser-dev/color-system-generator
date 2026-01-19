@@ -1,0 +1,241 @@
+.app {
+  min-height: 100vh;
+}
+
+.header {
+  background: #131313;
+  border-bottom: 2px solid #242424;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+h1 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.8em;
+}
+
+.header-actions {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.btn-primary {
+  background: #242424;
+  color: white;
+  border: 2px solid #242424;
+}
+
+.btn-primary:hover {
+  background: #2a2a2a;
+  border-color: #404040;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: white;
+  border: 2px solid #242424;
+}
+
+.btn-secondary:hover {
+  background: #242424;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.picker-section {
+  margin-bottom: 40px;
+}
+
+.picker-card {
+  background: #131313;
+  border: 2px solid #242424;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 400px;
+}
+
+.picker-card label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 15px;
+  font-size: 1.1em;
+}
+
+.picker-input {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+input[type="color"] {
+  width: 80px;
+  height: 60px;
+  border: 2px solid #242424;
+  border-radius: 8px;
+  cursor: pointer;
+  background: transparent;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 15px;
+  background: #0a0a0a;
+  border: 2px solid #242424;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  font-family: 'Monaco', 'Menlo', monospace;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: #404040;
+}
+
+section {
+  margin-bottom: 50px;
+}
+
+h2 {
+  font-size: 1.8em;
+  margin-bottom: 25px;
+}
+
+h3 {
+  font-size: 1.2em;
+  margin-bottom: 15px;
+  color: #aaa;
+}
+
+.scale-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.harmony-section {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.harmony-group {
+  background: #131313;
+  border: 2px solid #242424;
+  border-radius: 12px;
+  padding: 25px;
+}
+
+.harmony-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.color-card {
+  min-height: 150px;
+  border-radius: 12px;
+  padding: 20px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 2px solid rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.color-card:hover {
+  transform: translateY(-4px);
+}
+
+.color-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.color-label {
+  font-weight: 700;
+  font-size: 1.1em;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.color-hex {
+  font-family: 'Monaco', 'Menlo', monospace;
+  font-size: 1em;
+  font-weight: 600;
+}
+
+.color-rgb {
+  font-family: 'Monaco', 'Menlo', monospace;
+  font-size: 0.85em;
+  opacity: 0.8;
+}
+
+.color-contrast {
+  font-size: 0.75em;
+  opacity: 0.9;
+  margin-top: 4px;
+}
+
+.copy-icon {
+  align-self: flex-end;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.color-card:hover .copy-icon {
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  .header-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  h1 {
+    font-size: 1.5em;
+  }
+
+  .scale-grid,
+  .harmony-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+
+  .picker-card {
+    max-width: 100%;
+  }
+}
